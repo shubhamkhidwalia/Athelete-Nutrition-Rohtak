@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111713">
+  <title>Athlete Nutrition Rohtak | Sports Nutrition Store</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline">ATHLETE NUTRITION ROHTAK <span>•</span> SPORTS NUTRITION & SUPPLEMENTS</div>
+  <header class="header">
+    <a class="brand" href="#home"><span class="brand-mark"><b>♛</b><small>AN</small></span><span>ATHLETE <em>NUTRITION</em><small>ROHTAK · FUEL YOUR POTENTIAL</small></span></a>
+    <nav id="nav"><a href="#shop">Shop</a><a href="#delivery">Delivery</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <div class="header-actions"><button id="searchToggle" class="ghost">⌕</button><button id="bagOpen" class="bag">Bag <b id="bagCount">0</b></button><button id="menuToggle" class="ghost menu">☰</button></div>
+  </header>
+  <div id="searchPanel" class="search-panel hidden"><input id="searchInput" placeholder="Search products or categories"><button id="searchClear">Clear</button></div>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">100% AUTHENTIC SUPPLEMENTS · ROHTAK</p>
+        <h1>FUEL YOUR<br><i>FITNESS JOURNEY.</i></h1>
+        <p>Discover sports nutrition from Athlete Nutrition Rohtak. Explore the range, enquire about authentic products and get delivery information across India.</p>
+        <div class="actions"><a class="button primary" href="#shop">Explore the store <span>↗</span></a><a class="underlink" href="#contact">Talk to the team →</a></div>
+        <div class="location-chip">⌖ Sheela Cinema · Opp. SPES Hospital · Rohtak</div>
+      </div>
+      <div class="hero-visual" aria-label="Illustrative sports nutrition product artwork">
+        <div class="ring ring-a"></div><div class="ring ring-b"></div>
+        <div class="jar"><b>AN</b><strong>SPORTS<br>NUTRITION</strong><small>ATHLETE NUTRITION</small></div>
+        <span class="visual-note note-one">PERFORMANCE<br><b>STARTS HERE</b></span>
+        <span class="visual-note note-two">ROHTAK · HARYANA</span>
+      </div>
+    </section>
+    <section class="trust">
+      <div><b>01</b><span>Sports nutrition</span></div><div><b>02</b><span>Product enquiries</span></div><div><b>03</b><span>Online ordering demo</span></div><div><b>04</b><span>Delivery enquiries</span></div>
+    </section>
+    <section class="section" id="shop">
+      <div class="section-head"><div><p class="eyebrow">THE PRODUCT RANGE</p><h2>Find your <i>fuel.</i></h2></div><p>Browse sample categories and build an order enquiry. Exact brands, variants, stock and prices will be added after the owner approves the catalogue.</p></div>
+      <div class="filters" id="filters">
+        <button class="active" data-category="All">All</button><button data-category="Protein">Protein</button><button data-category="Performance">Performance</button><button data-category="Wellness">Wellness</button><button data-category="Accessories">Accessories</button>
+      </div>
+      <div id="products" class="product-grid"></div>
+    </section>
+    <section class="feature" id="delivery">
+      <div><p class="eyebrow">ORDERING & DELIVERY</p><h2>From your bag<br>to your <i>doorstep.</i></h2></div>
+      <div><p>This demo shows a possible online ordering journey with prepaid and Cash on Delivery options, order status and shipment tracking screens. Actual payment and courier services will be connected only after the business approves its providers and accounts.</p><a href="#contact" class="button outline">Ask about delivery ↗</a></div>
+    </section>
+    <section class="section steps" id="about">
+      <p class="eyebrow">ATHLETE NUTRITION · ROHTAK</p><h2>Good products.<br><i>Clear guidance.</i></h2>
+      <div class="step-grid"><article><b>01</b><h3>Explore</h3><p>Browse product categories and enquire about the exact brand, size and availability.</p></article><article><b>02</b><h3>Place an order</h3><p>Choose a payment preference in the demo and share your delivery details.</p></article><article><b>03</b><h3>Track</h3><p>Follow order progress and courier updates once a shipping provider is connected.</p></article></div>
+    </section>
+    <section class="contact" id="contact">
+      <div><p class="eyebrow">VISIT OR CONNECT</p><h2>Need help choosing<br><i>your nutrition?</i></h2>
+        <p>ATHLETE NUTRITION ROHTAK</p><p>Sheela Cinema, opposite SPES Hospital, Rohtak, Haryana 124001</p>
+        <p><a href="tel:+918059848228">+91 80598 48228</a></p>
+        <div class="contact-links"><a href="https://www.instagram.com/athletenutritionrohtak/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://maps.app.goo.gl/b1dFveHnBLrboR4C9" target="_blank" rel="noopener">Google Maps ↗</a><a id="waLink" href="#">WhatsApp ↗</a></div>
+      </div>
+      <form id="leadForm" class="lead-form">
+        <label>Your name<input required name="name" placeholder="Name"></label>
+        <label>Mobile / WhatsApp<input required name="phone" placeholder="Mobile number"></label>
+        <label>Enquiry type<select name="topic"><option>Product availability</option><option>Order and delivery</option><option>Bulk / gym enquiry</option><option>Other</option></select></label>
+        <label>Message<textarea name="message" rows="3" placeholder="What product or information are you looking for?"></textarea></label>
+        <button class="button primary" type="submit">Send enquiry ↗</button>
+        <small>Demo only: enquiries are stored in this browser and can open WhatsApp when the verified number is configured.</small>
+      </form>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark"><b>♛</b><small>AN</small></span><span>ATHLETE <em>NUTRITION</em><small>ROHTAK</small></span></a><span>Demo concept · Product details subject to confirmation</span><a href="admin.html">Admin preview ↗</a></footer>
+
+  <div id="overlay" class="overlay hidden"></div>
+  <aside id="bagDrawer" class="drawer"><div class="drawer-head"><h3>Your bag <small id="drawerCount">(0)</small></h3><button id="bagClose" class="x">×</button></div><div id="bagItems" class="bag-items"></div><div class="drawer-foot"><div class="total"><span>Estimated total</span><b id="bagTotal">₹0</b></div><p>Final availability, shipping, taxes and payment will be confirmed by the store.</p><button id="checkoutOpen" class="button primary wide">Continue to checkout ↗</button></div></aside>
+  <dialog id="checkoutDialog"><form id="checkoutForm" class="dialog-form">
+    <button type="button" id="dialogClose" class="x close-dialog">×</button><p class="eyebrow">ORDER ENQUIRY</p><h2>Delivery <i>details.</i></h2>
+    <label>Full name<input required name="customer"></label><label>Mobile number<input required name="mobile"></label><label>6-digit pincode<input required name="pincode" pattern="[0-9]{6}"></label><label>Delivery address<textarea required name="address" rows="2"></textarea></label>
+    <fieldset><legend>Preferred payment method</legend><label class="radio"><input type="radio" name="payment" value="Prepaid online" checked> Prepaid online (gateway demo)</label><label class="radio"><input type="radio" name="payment" value="Cash on Delivery"> Cash on Delivery (COD)</label></fieldset>
+    <p class="demo-warning">Payment is simulated in this demo. No money will be collected and no real order is placed.</p>
+    <button class="button primary wide" type="submit">Place demo order ↗</button>
+  </form></dialog>
+  <div id="toast" class="toast"></div>
+  <script src="config.js"></script><script src="store.js"></script>
+</body>
+</html>
